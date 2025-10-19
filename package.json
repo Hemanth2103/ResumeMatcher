@@ -1,0 +1,25 @@
+{
+  "name": "resume-jd-matcher",
+  "version": "1.0.0",
+  "description": "AI-powered Resume and Job Description Matcher with ATS Optimization",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npx nodemon index.js",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && node index.js"
+  },
+  "keywords": [
+    "resume",
+    "ats",
+    "job-description",
+    "matcher"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
